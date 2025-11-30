@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Legislature</string>
+
+    <string name="login_title">Legislature App Login</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_signup_redirect">Don\'t have an account? Sign Up</string>
+    <string name="signup_title">Create Account</string>
+    <string name="signup_name_hint">Full Name</string>
+    <string name="signup_password_hint">Password (min 6 characters)</string>
+    <string name="signup_role_citizen">Citizen</string>
+    <string name="signup_role_provider">Legal Service Provider</string>
+    <string name="btn_signup">Sign Up</string>
+    <string name="btn_login_redirect">Already have an account? Login</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_notifications">Alerts</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="profile_title">My Profile Details</string>
+    <string name="profile_btn_activity">View Bookings/Activity</string>
+    <string name="profile_btn_signout">Sign Out</string>
+
+    <string name="appointment_title">Appointment Request Details</string>
+    <string name="btn_accept_booking">Accept Appointment</string>
+    <string name="btn_decline_booking">Decline Appointment</string>
+
+</resources>
